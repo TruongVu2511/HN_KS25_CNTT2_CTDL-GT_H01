@@ -11,8 +11,8 @@
 
 | Hàm | Độ phức tạp thời gian (xấu nhất) | Lý do (một câu) |
 |---|---|---|
-| tim_may | O(n) |sử dụng vòng lặp để tìm  |
-| loc_trung | O(n) |sử dụng vòng lặp để kiểm tra trùng |
+| tim_may | O(n) |sử dụng vòng lặp for để tìm  |
+| loc_trung | O(n) |sử dụng vòng lặp for để kiểm tra trùng |
 | goi_het | O(n) |sử dụng vòng lặp while|
 
 ## 4.2. Hàng máy chờ kiểm tra
